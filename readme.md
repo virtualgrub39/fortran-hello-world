@@ -1,0 +1,1 @@
+# Still better syntax than rust smh
